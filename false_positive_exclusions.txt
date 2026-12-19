@@ -13,7 +13,9 @@ Hashnode
 Houzz
 Hubski
 Instapaper
+Kongregate
 Linktree
+LiveJournal
 Memrise
 ObservableHQ
 Odysee
@@ -31,6 +33,7 @@ Spotify
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
